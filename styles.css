@@ -1,0 +1,339 @@
+body {
+  margin: 0;
+  padding: 18px;
+  font-family: Arial, sans-serif;
+  color: #222;
+  background: linear-gradient(180deg, #f8fbfd, #edf1f6);
+}
+
+header,
+main,
+footer {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 28px;
+  background: #fff;
+  border: 1px solid #c8d0db;
+  border-bottom: 0;
+  border-radius: 18px 18px 0 0;
+  box-shadow: 0 16px 40px rgba(41, 53, 82, 0.12);
+}
+
+header > a {
+  font: 700 28px Georgia, serif;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+nav a,
+#anmalan-form label {
+  font-weight: 700;
+}
+
+.active {
+  color: #c53c22;
+  text-decoration: underline;
+}
+
+main {
+  background: #fff;
+  border: 1px solid #c8d0db;
+  border-top: 0;
+  box-shadow: 0 16px 40px rgba(41, 53, 82, 0.12);
+}
+
+#start {
+  min-height: 420px;
+  background: linear-gradient(135deg, #5385a4, #386289 40%, #2b2a2d);
+}
+
+#start > div {
+  padding: 60px 48px;
+  color: #fff;
+}
+
+#start > div p:first-child {
+  color: #ffcdbf;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+#start h1 {
+  margin: 0 0 16px;
+  max-width: 12ch;
+  font-size: 58px;
+  line-height: 1;
+}
+
+.knapp {
+  display: inline-block;
+  margin: 12px 10px 0 0;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.orange {
+  color: #fff;
+  background: linear-gradient(135deg, #ff6a2a, #c53c22);
+}
+
+.ljus {
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+#om-oss {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 28px;
+  padding: 42px 48px;
+  background: #e5eef5;
+  border: 1px solid #c8d0db;
+  border-left: 0;
+  border-right: 0;
+}
+
+#om-oss-bild img {
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+  object-fit: cover;
+  border: 1px solid #c8d0db;
+  border-radius: 18px;
+}
+
+#om-oss p:first-child,
+#rubrik p {
+  color: #7380a9;
+}
+
+#om-oss h2,
+#utbildningar h2,
+#rubrik h1 {
+  margin: 0 0 12px;
+  color: #6c78a1;
+  font-size: 48px;
+}
+
+#utbildningar,
+#lektioner-sida,
+#anmalan-sida {
+  padding: 42px 48px;
+}
+
+#kort {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+#kort div {
+  min-height: 170px;
+  padding: 24px 22px;
+  border: 1px solid #c8d0db;
+  border-radius: 18px;
+  background: linear-gradient(180deg, #fff, #f7f9fc);
+}
+
+#kort h3 {
+  margin: 0 0 16px;
+  padding-bottom: 12px;
+  color: #33415c;
+  border-bottom: 2px solid rgba(115, 128, 169, 0.18);
+}
+
+#utbildningar > p {
+  margin-top: 28px;
+  text-align: center;
+}
+
+.rubrik-rad {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+#priser {
+  display: grid;
+  grid-template-columns: 1.35fr 0.8fr;
+  gap: 34px;
+}
+
+#paket {
+  display: grid;
+  gap: 18px;
+}
+
+#paket > div {
+  padding: 20px 18px;
+  color: #fff;
+  background: #5f7c8f;
+}
+
+#paket h2 {
+  margin: 0 0 6px;
+  font-size: 28px;
+}
+
+.paket-pris {
+  margin-left: 10px;
+  color: #dce8f3;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+#paket p,
+aside h3,
+#form-meddelande {
+  margin: 0;
+}
+
+aside {
+  background: #fff;
+  border: 1px solid #c8d0db;
+}
+
+#färg {
+  height: 190px;
+  background: center / cover no-repeat url("andibreit-drivers-license-3605411_1920.jpg");
+}
+
+aside h3 {
+  padding: 12px 16px;
+  color: #c53c22;
+  text-align: center;
+  border: 1px solid #c8d0db;
+  border-left: 0;
+  border-right: 0;
+}
+
+#lista > div {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+}
+
+#lista > div:nth-child(odd) {
+  background: #f1f1f1;
+}
+
+.pris,
+#lista > div span:last-child {
+  color: #111;
+}
+
+.pris {
+  font-weight: 600;
+}
+
+#lista > div span:last-child {
+  text-align: right;
+  white-space: nowrap;
+}
+
+#form-box {
+  max-width: 700px;
+}
+
+#anmalan-form {
+  display: grid;
+  gap: 12px;
+  padding: 24px;
+  background: #f7f9fc;
+  border: 1px solid #c8d0db;
+  border-radius: 18px;
+}
+
+#anmalan-form input,
+#anmalan-form textarea,
+#anmalan-form select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #c8d0db;
+  border-radius: 10px;
+  font: inherit;
+}
+
+#valtyp-val,
+#valtyp-val label {
+  display: flex;
+  align-items: center;
+}
+
+#valtyp-val {
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+#valtyp-val label {
+  gap: 8px;
+}
+
+#valtyp-val input {
+  width: auto;
+}
+
+#anmalan-form textarea {
+  resize: vertical;
+}
+
+#form-meddelande {
+  min-height: 24px;
+  font-weight: 700;
+}
+
+.dolt {
+  display: none;
+}
+
+footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  padding: 18px 28px;
+  color: #fff;
+  background: #596073;
+  border: 1px solid #596073;
+  border-top: 0;
+  border-radius: 0 0 18px 18px;
+  box-shadow: 0 16px 40px rgba(41, 53, 82, 0.12);
+}
+
+footer div {
+  display: grid;
+  gap: 6px;
+}
+
+@media (max-width: 900px) {
+  #priser,
+  #om-oss,
+  #kort,
+  footer {
+    grid-template-columns: 1fr;
+  }
+
+  #paket > div {
+    padding: 18px 16px;
+  }
+}

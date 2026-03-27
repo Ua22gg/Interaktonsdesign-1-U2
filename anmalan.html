@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anmälan | Hannas Trafikskola</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <a href="index.html">Hannas Trafikskola</a>
+    <nav>
+      <a href="index.html">Startsida</a>
+      <a href="lektioner.html">Lektioner</a>
+      <a class="active" href="anmalan.html">Anmälan</a>
+      <a>Om oss</a>
+      <a>Öppettider</a>
+    </nav>
+  </header>
+
+  <main id="anmalan-sida">
+    <section id="rubrik">
+      <p>Skicka in din anmälan</p>
+      <h1>Anmälan</h1>
+    </section>
+
+    <section id="form-box">
+      <form id="anmalan-form">
+        <p><strong>Välj utbildningstyp</strong></p>
+        <div id="valtyp-val">
+          <label><input type="radio" name="valtyp" value="paket"> Paket</label>
+          <label><input type="radio" name="valtyp" value="lektion"> Lektioner från tabellen</label>
+        </div>
+
+        <div id="paket-val-box" class="dolt">
+          <label for="paket-val">Välj paket</label>
+          <select id="paket-val" name="paket-val">
+            <option value="">Välj paket</option>
+            <option value="Paket 1 - 7000 kr">Paket 1 - 7000 kr</option>
+            <option value="Paket 2 - 11 700 kr">Paket 2 - 11 700 kr</option>
+            <option value="Paket 3 - 20 200 kr">Paket 3 - 20 200 kr</option>
+          </select>
+        </div>
+
+        <div id="lektion-val-box" class="dolt">
+          <label for="lektion-val">Välj lektion</label>
+          <select id="lektion-val" name="lektion-val">
+            <option value="">Välj lektion</option>
+            <option value="1 lektion - 680 kr (40min)">1 lektion - 680 kr (40min)</option>
+            <option value="1 lektion - 900 kr (55min)">1 lektion - 900 kr (55min)</option>
+            <option value="5 lektioner - 3 250 kr (40min)">5 lektioner - 3 250 kr (40min)</option>
+            <option value="5 lektioner - 4 300 kr (55min)">5 lektioner - 4 300 kr (55min)</option>
+            <option value="10 lektioner - 8 500 kr (55min)">10 lektioner - 8 500 kr (55min)</option>
+          </select>
+        </div>
+
+        <label for="val">Vald utbildning</label>
+        <input id="val" name="val" type="text" readonly>
+
+        <label for="fornamn">Förnamn</label>
+        <input id="fornamn" name="fornamn" type="text" required>
+
+        <label for="efternamn">Efternamn</label>
+        <input id="efternamn" name="efternamn" type="text" required>
+
+        <label for="epost">E-post</label>
+        <input id="epost" name="epost" type="email" required>
+
+        <label for="telefon">Telefonnummer</label>
+        <input id="telefon" name="telefon" type="text" required>
+
+        <label for="meddelande">Meddelande</label>
+        <textarea id="meddelande" name="meddelande" rows="5"></textarea>
+
+        <p id="form-meddelande"></p>
+        <button class="knapp orange" type="submit">Skicka anmälan</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div>
+      <strong>Södra gatan 12</strong>
+      <span>582 18, Linköping</span>
+    </div>
+    <div>
+      <strong>info@hannastrafikskola.se</strong>
+      <span>Mån-Fre 09:00-18:00</span>
+    </div>
+    <div>
+      <strong>013-181 147</strong>
+      <span>Lör 10:00-14:00</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
