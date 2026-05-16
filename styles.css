@@ -214,7 +214,7 @@ aside {
 
 #färg {
   height: 190px;
-  background: center / cover no-repeat url("andibreit-drivers-license-3605411_1920.jpg");
+  background: rgb(254, 244, 245);
 }
 
 aside h3 {
